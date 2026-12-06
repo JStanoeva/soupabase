@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  🍲 <b><a href="https://jstanoeva.github.io/soupabase/">Taste it live at jstanoeva.github.io/soupabase</a></b> 🍲
+</p>
+
+<p align="center">
   <img alt="license: MIT (Melt Into Tora)" src="https://img.shields.io/badge/license-MIT%20(Melt%20Into%20Tora)-3ECF8E?style=flat-square" />
   <img alt="meltitude: 100%" src="https://img.shields.io/badge/meltitude-100%25-F5C451?style=flat-square" />
   <img alt="trainable parameters: 0" src="https://img.shields.io/badge/trainable%20parameters-0-82E8B6?style=flat-square" />
@@ -66,6 +70,12 @@ npm run dev      # warm up the kitchen at http://localhost:5173
 | `npm run build` | Type-checks with `tsc -b`, then bakes a production bowl into `dist/`. |
 | `npm run preview` | Serves the built bowl so you can taste it before serving. |
 | `npm run lint` | Runs oxlint. It finds crumbs. |
+
+### 🚀 Serving it (deploy)
+
+Every push to `main` is cooked by GitHub Actions (`.github/workflows/deploy.yml`) and served on
+GitHub Pages at **https://jstanoeva.github.io/soupabase/**. Vite builds with a relative `base`,
+so the bowl works from any sub-path. No extra seasoning required.
 
 ## 🥄 The recipe (stack)
 
